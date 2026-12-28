@@ -1,0 +1,25 @@
+{
+  "engine": "article-banner/1",
+  "generator": "scripts/banner/generate.ts",
+  "seed": 104398354,
+  "seedSuffix": "",
+  "generatedAt": "2026-12-28T17:46:21.413Z",
+  "brief": {
+    "title": "How to use StorX with DiCompute Desktop",
+    "motif": "containers",
+    "motifMatched": [
+      "storage"
+    ],
+    "accentCategory": "product",
+    "accent": "#f09249",
+    "composition": "one focal motif right of centre in the upper 60%, calm lower 40%, flat duotone with uniform film grain"
+  },
+  "checks": {
+    "width": 1600,
+    "height": 900,
+    "bytes": 47086,
+    "maxBytes": 307200,
+    "lower40ContrastVsWhite": "19.62:1",
+    "ocr": "not applicable -- engine A renders no text layers"
+  }
+}
