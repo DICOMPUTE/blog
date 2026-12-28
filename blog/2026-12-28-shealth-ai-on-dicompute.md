@@ -5,7 +5,8 @@ date: 2026-12-28
 authors: [DiCompute team]
 tags: [health, models, vision, api, case-study]
 categories: [product]
-cover: /blog/shealth-ai-on-dicompute/opengraph-image
+cover: /blog-assets/blog/shealth-ai-on-dicompute/banner.webp
+coverAlt: "Duotone editorial illustration: a tilted orbit ring around a solid point, with a second point travelling the ring, picked out in accent; an amber accent on a deep ink field."
 ---
 
 [Shealth AI](https://shealth.ai) builds AI tools for healthcare: a health companion, an imaging sandbox and tools for clinical research. Its models run on DiCompute. This post shows the setup end to end, so the Shealth team and anyone building a similar health app can repeat it.
