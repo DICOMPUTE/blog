@@ -23,7 +23,7 @@ Errors from the API are JSON with `error.message`, `error.type`, `error.code` an
 | 400 | `no_capable_worker_for_model` | No provider online right now can take what you sent, such as an image | Later |
 | 401 | `invalid_api_key` | The key is wrong or missing | No |
 | 402 | `insufficient_quota` or a spend cap code | Not enough credit, or a cap was reached | No |
-| 403 | `community_consent_required` | The account has not allowed community computers | No |
+| 403 | `community_consent_required` | The account turned Community computers off | No |
 | 404 | `model_not_found` | The model ID is unknown or retired, or no computer serves it | Fall back |
 | 429 | `rate_limit_exceeded` | Your rate limit, or no free capacity | Yes, after `retry-after` |
 | 502 | `upstream_unavailable` | The computers tried all failed | Yes, with backoff |

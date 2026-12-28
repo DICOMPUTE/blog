@@ -15,7 +15,7 @@ This guide uses MedGemma 2 in the DiCompute [web chat](/console). Its output is 
 
 ## Decide what you are willing to send
 
-Your results are health data. DiCompute's [privacy policy](/privacy) says not to send regulated data, including health data, or anything you could not accept an operator seeing. MedGemma runs on computers shared by DiCompute members, and whoever runs one can technically read the requests it serves.
+Your results are health data. DiCompute's current [privacy policy](/privacy) says: "You may send de-identified health data to health models such as MedGemma. Do not send identifiable health data: names, dates of birth, record numbers, faces, addresses or other direct identifiers." MedGemma runs on computers shared by DiCompute members, and whoever runs one can technically read the requests it serves.
 
 The careful way is to type only the lines you want explained, with nothing that identifies you. Do not upload the whole page. A report usually carries your name, date of birth, record number and your doctor's name. [Privacy expectations](/docs/privacy-expectations) explains who can see what.
 

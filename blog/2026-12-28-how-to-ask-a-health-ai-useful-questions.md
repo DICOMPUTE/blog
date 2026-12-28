@@ -27,7 +27,7 @@ Better:
 
 Useful context is often an age range, sex if it matters, how long something has gone on, and known conditions or medicines. Leave out names, addresses, dates of birth, record numbers and your employer. They add nothing to the answer.
 
-Health details can still be sensitive without a name. DiCompute's [privacy policy](/privacy) says not to send regulated data, including health data, or anything you could not accept an operator seeing. Ask in general terms where you can.
+Health details can still be sensitive without a name. DiCompute's current [privacy policy](/privacy) says: "You may send de-identified health data to health models such as MedGemma. Do not send identifiable health data: names, dates of birth, record numbers, faces, addresses or other direct identifiers." Ask in general terms where you can.
 
 ## Always include units
 

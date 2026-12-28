@@ -21,7 +21,7 @@ MedGemma is released under Google's [Health AI Developer Foundations terms](http
 
 ## 2. Keep real patient data out
 
-Use invented cases and public or synthetic images that you are allowed to use. DiCompute's [privacy policy](/privacy) says not to send regulated data, including health data. MedGemma runs on computers shared by DiCompute members, and whoever runs one can technically read the requests it serves. Settle what your live product may send, with your privacy and legal people, before you build around it.
+Use invented cases and public or synthetic images that you are allowed to use. DiCompute's current [privacy policy](/privacy) says: "You may send de-identified health data to health models such as MedGemma. Do not send identifiable health data: names, dates of birth, record numbers, faces, addresses or other direct identifiers." MedGemma runs on computers shared by DiCompute members, and whoever runs one can technically read the requests it serves. Settle what your live product may send, with your privacy and legal people, before you build around it.
 
 ## 3. Build a set of sample cases
 
@@ -66,7 +66,7 @@ At `max_tokens` 2000, full answers took 20 to 50 seconds in our tests, and the f
 Check what your app shows when:
 
 - no computer is free to serve the model (`model_not_found` or `model_warming`);
-- the account has not allowed community computers (`community_consent_required`);
+- the account turned Community computers off (`community_consent_required`);
 - the balance runs out (`insufficient_quota`);
 - the reply is cut off.
 

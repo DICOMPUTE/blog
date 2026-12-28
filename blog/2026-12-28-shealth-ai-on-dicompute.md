@@ -26,7 +26,7 @@ The key never reaches the browser or the phone. Every request goes through Sheal
 
 1. Create the account at [dicompute.ai](/) and add credit in Settings, Billing.
 2. Create one API key per environment (development, staging, production), as described in [API keys](/docs/api-keys), and keep each in the server's secret store.
-3. Allow community computers in Settings, Privacy. MedGemma runs on computers shared by DiCompute members; [privacy expectations](/docs/privacy-expectations) explains what that means.
+3. Community computers is on by default. If you turned it off, switch on **Allow community computers** in Settings, Privacy. MedGemma runs on computers shared by DiCompute members; [privacy expectations](/docs/privacy-expectations) explains what that means.
 
 ## Streaming chat for the companion
 
@@ -88,7 +88,7 @@ Telling the model what the image is ("an adult PA chest X-ray", "a dermoscopy ph
 | --- | --- | --- |
 | `model_not_found` (404) or `model_warming` (503) | No computer serving MedGemma 2 is free, or it is still loading | Retry after a few seconds; for text, try `medgemma-4b-it` |
 | `insufficient_quota` | The account is out of credit | Alert the team; show users a "try again later" message |
-| `community_consent_required` | Community computers are not allowed on the account | Allow them in Settings, Privacy |
+| `community_consent_required` | The account turned Community computers off | Turn them on in Settings, Privacy |
 | `finish_reason: "length"` | The reply ran out of tokens | Raise `max_tokens` |
 
 Log the response `id` (it starts with `chatcmpl-req_`) with each request, so a problem can be traced without storing the question itself.

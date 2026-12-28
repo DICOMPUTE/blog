@@ -15,7 +15,7 @@ An app like [Shealth AI](https://shealth.ai) needs a model that can explain heal
 
 1. Sign in at [dicompute.ai](/) and add credit in Settings, Billing.
 2. Create an API key, as described in [API keys](/docs/api-keys). It is shown once.
-3. Turn on Community computers in Settings, Privacy. MedGemma runs on computers shared by DiCompute members. Read [privacy expectations](/docs/privacy-expectations) first.
+3. Community computers is on by default. If you turned it off, switch on **Allow community computers** in Settings, Privacy. MedGemma runs on computers shared by DiCompute members. Read [privacy expectations](/docs/privacy-expectations) first.
 
 The model ID is `medgemma-2-e4b-it`. The price on 28 December is $0.05 per million input tokens and $0.20 per million output tokens. The [model page](/models/medgemma-2-e4b-it) shows the current price and availability.
 
@@ -134,7 +134,7 @@ The reply is JSON with `answer`, `truncated` and `notice`. Expect to wait. In Di
 | --- | --- | --- |
 | `401` | Wrong or missing key | Check the environment variable |
 | `402` | Not enough credit, or a spend cap | Add credit. Do not retry on a timer |
-| `403` `community_consent_required` | Community computers are off | Turn them on in Settings, Privacy |
+| `403` `community_consent_required` | The account turned Community computers off | Turn them on in Settings, Privacy |
 | `404` `model_not_found` | Wrong ID, or no computer is serving the model | Check the model list, then retry later |
 | `429` | A rate limit, or capacity is full | Wait for `retry-after` |
 

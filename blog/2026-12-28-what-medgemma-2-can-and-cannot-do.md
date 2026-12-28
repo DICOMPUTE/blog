@@ -50,7 +50,7 @@ So if MedGemma 2 says an image looks normal, do not take that as reassurance. A 
 
 ## Before you type anything personal
 
-MedGemma 2 on DiCompute runs on computers shared by DiCompute members. Whoever runs the computer that handles your request can technically read it. DiCompute's [privacy policy](/privacy) goes further: it says not to send regulated data, including health data, or anything you could not accept an operator seeing.
+MedGemma 2 on DiCompute runs on computers shared by DiCompute members. Whoever runs the computer that handles your request can technically read it. DiCompute's current [privacy policy](/privacy) says: "You may send de-identified health data to health models such as MedGemma. Do not send identifiable health data: names, dates of birth, record numbers, faces, addresses or other direct identifiers."
 
 In practice, ask general questions. Leave out names, dates of birth, record numbers and anything else that points to a person. [Privacy expectations](/docs/privacy-expectations) explains who can see what.
 

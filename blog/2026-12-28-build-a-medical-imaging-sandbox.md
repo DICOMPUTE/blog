@@ -88,7 +88,7 @@ Count how often drafts are corrected, by image type. That tells you where the mo
 
 ## Handle failures plainly
 
-Requests take time, often 20 to 50 seconds, so show progress. If the API returns `model_not_found` or `model_warming` (no computer free yet), offer to retry later. `medgemma-4b-it` is not a fallback here, because it reads text only. A `community_consent_required` error means the account has not allowed community computers in Settings, Privacy.
+Requests take time, often 20 to 50 seconds, so show progress. If the API returns `model_not_found` or `model_warming` (no computer free yet), offer to retry later. `medgemma-4b-it` is not a fallback here, because it reads text only. A `community_consent_required` error means the account turned Community computers off in Settings, Privacy.
 
 ## Where the image goes
 

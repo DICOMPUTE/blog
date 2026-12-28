@@ -89,7 +89,7 @@ MedGemma is released under Google's [Health AI Developer Foundations terms](http
 
 - `model_not_found` or `model_warming` (no computer free yet): wait and retry. For text, `medgemma-4b-it` is an alternative. Test it separately, as it is a different model.
 - `insufficient_quota`: the account is out of credit. Alert your team.
-- `community_consent_required`: allow community computers in Settings, Privacy.
+- `community_consent_required`: the account turned Community computers off. Turn them on in Settings, Privacy.
 - `429`: wait for the time in the `retry-after` header. See [rate limits](/docs/rate-limits).
 
 ## Privacy

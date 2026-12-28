@@ -50,7 +50,7 @@ You can pause or stop at any time.
 
 Do not plan on income. Three facts as of today:
 
-- Your computer serves your own account's requests. Other accounts reach it only if they turned on **Community computers**, which is off by default. You may get few requests or none.
+- Your computer serves your own account's requests. Other accounts can reach it unless they turned **Community computers** off; it is on by default. You may get few requests or none.
 - Served requests can be credited to your account as earnings.
 - Payouts are not available yet, so a balance stays in your account. [Operate](/operate) shows the current state.
 

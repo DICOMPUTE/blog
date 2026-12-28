@@ -13,7 +13,7 @@ This post builds a chatbot backend in Python. It accepts a conversation, adds yo
 
 ## Setup
 
-Create an account at [dicompute.ai](/), add credit, and [create an API key](/docs/api-keys). Turn on Community computers in Settings, Privacy, because MedGemma runs on computers shared by DiCompute members.
+Create an account at [dicompute.ai](/), add credit, and [create an API key](/docs/api-keys). MedGemma runs on computers shared by DiCompute members. Community computers is on by default; if you turned it off, switch on **Allow community computers** in Settings, Privacy.
 
 ```bash
 pip install fastapi uvicorn openai
@@ -140,7 +140,7 @@ Full answers from MedGemma 2 took 20 to 50 seconds in DiCompute's tests on 28 De
 
 ## Errors
 
-The handler returns plain messages to the user and logs the detail for you. Two causes need action from you, not a retry. A `402` means the account is out of credit or hit a spend cap. A `403` with `community_consent_required` means the Community computers setting is off.
+The handler returns plain messages to the user and logs the detail for you. Two causes need action from you, not a retry. A `402` means the account is out of credit or hit a spend cap. A `403` with `community_consent_required` means the account turned Community computers off.
 
 A `404` with `model_not_found` can also mean that no computer is serving the model at that moment. Check `GET /openai/v1/models` before you change any code.
 
