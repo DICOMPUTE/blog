@@ -21,7 +21,7 @@ Intel Macs have a build too, but the model runs on the processor there and is mu
 
 ## Install the app
 
-The Mac build is a beta, and the [desktop download page](/desktop) still marks macOS as coming soon. The Mac files are on the [DiCompute Desktop release page](https://github.com/DICOMPUTE/Open/releases), in the newest release, under "macOS".
+The Mac build is a beta. Download it from the [desktop download page](/desktop), which offers the Apple silicon version on a Mac and links the Intel one. The files are also on the [DiCompute Desktop release page](https://github.com/DICOMPUTE/Open/releases), in the newest release.
 
 The build is not notarized by Apple and does not update itself. The release notes give a one-line Terminal installer and a manual `.dmg` route. With the `.dmg`, open the app once, then go to System Settings, Privacy & Security and choose Open Anyway. Install each new version by hand.
 
