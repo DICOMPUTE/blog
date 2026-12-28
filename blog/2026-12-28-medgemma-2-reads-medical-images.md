@@ -5,7 +5,8 @@ date: 2026-12-28
 authors: [DiCompute team]
 tags: [models, health, vision, api, chat]
 categories: [product]
-cover: /blog/medgemma-2-reads-medical-images/opengraph-image
+cover: /blog-assets/blog/medgemma-2-reads-medical-images/banner.webp
+coverAlt: "Duotone editorial illustration: a tilted orbit ring around a solid point, with a second point travelling the ring, picked out in accent; an amber accent on a deep ink field."
 ---
 
 MedGemma 2 E4B is now live on DiCompute with image input turned on. It is Google's open medical model: it describes medical images and explains health questions in plain language. You can use it in the web chat with no code, or through the same OpenAI-compatible API as every other model here.
