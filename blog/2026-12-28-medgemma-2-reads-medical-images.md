@@ -93,7 +93,7 @@ The response's `model` field names the model that answered. When a `reasoning` f
 ## Limits to know
 
 - **It does not make clinical decisions.** MedGemma is released under Google's [Health AI Developer Foundations terms](https://developers.google.com/health-ai-developer-foundations/terms), and its output is not meant for diagnosis or treatment without proper validation. Use it to describe, explain and draft; a qualified clinician decides.
-- **Capacity is growing.** MedGemma 2 is served by providers who share their computers, and only a few serve it so far. If a request returns `model_unavailable`, wait a minute and retry. For text questions, `medgemma-4b-it` is an alternative.
+- **Capacity is growing.** MedGemma 2 is served by providers who share their computers, and only a few serve it so far. If a request returns `model_not_found` (no computer is serving it right now) or `model_warming`, wait a minute and retry. For text questions, `medgemma-4b-it` is an alternative.
 - **Privacy.** Whoever runs the computer that serves a request can technically read it. Send de-identified data only, and read [privacy expectations](/docs/privacy-expectations) before using it with real cases.
 
 ## Help us grow it

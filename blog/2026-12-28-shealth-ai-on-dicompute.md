@@ -86,8 +86,8 @@ Telling the model what the image is ("an adult PA chest X-ray", "a dermoscopy ph
 
 | Error code | What it means | What Shealth's server does |
 | --- | --- | --- |
-| `model_unavailable` | No computer serving MedGemma 2 is free | Retry after a few seconds; for text, try `medgemma-4b-it` |
-| `insufficient_balance` | The account is out of credit | Alert the team; show users a "try again later" message |
+| `model_not_found` (404) or `model_warming` (503) | No computer serving MedGemma 2 is free, or it is still loading | Retry after a few seconds; for text, try `medgemma-4b-it` |
+| `insufficient_quota` | The account is out of credit | Alert the team; show users a "try again later" message |
 | `community_consent_required` | Community computers are not allowed on the account | Allow them in Settings, Privacy |
 | `finish_reason: "length"` | The reply ran out of tokens | Raise `max_tokens` |
 
