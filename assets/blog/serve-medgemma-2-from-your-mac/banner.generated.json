@@ -1,0 +1,26 @@
+{
+  "engine": "article-banner/1",
+  "generator": "scripts/banner/generate.ts",
+  "seed": 269725249,
+  "seedSuffix": "",
+  "generatedAt": "2026-12-28T12:35:28.994Z",
+  "brief": {
+    "title": "Serve MedGemma 2 from your Mac with DiCompute Desktop",
+    "motif": "orbit",
+    "motifMatched": [
+      "model",
+      "compute"
+    ],
+    "accentCategory": "providers",
+    "accent": "#8aa8ff",
+    "composition": "one focal motif right of centre in the upper 60%, calm lower 40%, flat duotone with uniform film grain"
+  },
+  "checks": {
+    "width": 1600,
+    "height": 900,
+    "bytes": 9220,
+    "maxBytes": 307200,
+    "lower40ContrastVsWhite": "19.62:1",
+    "ocr": "not applicable -- engine A renders no text layers"
+  }
+}

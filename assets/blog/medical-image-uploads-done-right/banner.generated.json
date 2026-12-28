@@ -1,0 +1,25 @@
+{
+  "engine": "article-banner/1",
+  "generator": "scripts/banner/generate.ts",
+  "seed": 633072311,
+  "seedSuffix": "",
+  "generatedAt": "2026-12-28T12:35:21.933Z",
+  "brief": {
+    "title": "Image uploads done right for vision models",
+    "motif": "orbit",
+    "motifMatched": [
+      "model"
+    ],
+    "accentCategory": "engineering",
+    "accent": "#4de7ff",
+    "composition": "one focal motif right of centre in the upper 60%, calm lower 40%, flat duotone with uniform film grain"
+  },
+  "checks": {
+    "width": 1600,
+    "height": 900,
+    "bytes": 9202,
+    "maxBytes": 307200,
+    "lower40ContrastVsWhite": "19.62:1",
+    "ocr": "not applicable -- engine A renders no text layers"
+  }
+}
