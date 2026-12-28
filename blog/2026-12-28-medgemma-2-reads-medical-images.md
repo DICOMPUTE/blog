@@ -50,7 +50,7 @@ curl -s https://dicompute.ai/openai/v1/chat/completions \
   -H "Content-Type: application/json" \
   -d '{
     "model": "medgemma-2-e4b-it",
-    "max_tokens": 800,
+    "max_tokens": 2000,
     "messages": [{"role": "user", "content": "Explain an HbA1c of 7.8% in plain language."}]
   }'
 ```
@@ -68,7 +68,7 @@ with open("chest-xray.jpg", "rb") as f:
 
 reply = client.chat.completions.create(
     model="medgemma-2-e4b-it",
-    max_tokens=800,
+    max_tokens=2000,
     messages=[{
         "role": "user",
         "content": [
@@ -84,7 +84,7 @@ The response's `model` field names the model that answered. When a `reasoning` f
 
 ## Getting good answers
 
-- **Set `max_tokens` to 700 or more.** A low limit can end the reply while the model is still thinking, leaving `content` empty with `finish_reason: "length"`.
+- **Set `max_tokens` to 2000.** A low limit can end the reply while the model is still thinking, leaving `content` empty with `finish_reason: "length"`.
 - **Send one image, cropped to what matters**, at most about 1024 pixels on the long side.
 - **Say what the image is**: "adult PA chest X-ray", "dermoscopy photo of a forearm lesion".
 - **Ask for findings, not a verdict**: "describe the findings and what a clinician would check next" works better than "is this cancer?"
