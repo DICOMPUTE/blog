@@ -5,6 +5,8 @@ date: 2026-12-28
 authors: [DiCompute team]
 tags: [storx, desktop, connectors, storage, how-to]
 categories: [product]
+cover: /blog-assets/blog/use-storx-with-dicompute/banner.webp
+coverAlt: "Duotone editorial illustration: a row of small containers, one lifted clear of its slot and picked out in accent; an amber accent on a deep ink field."
 ---
 
 [StorX](https://storx.io) is decentralized cloud storage: your files are encrypted, split and spread across independent storage nodes, and you reach them with S3-style keys. DiCompute Desktop now connects to it directly. You can pick files from StorX to use in a chat or a project, save chats and files back to StorX, and let a chat list and read your StorX files while you stay in control of every save.
