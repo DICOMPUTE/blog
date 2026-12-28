@@ -15,7 +15,7 @@ This is engineering guidance, not legal advice, and it does not tell you whether
 
 ## Know where the request goes
 
-MedGemma on DiCompute runs on computers shared by DiCompute members. Whoever runs the computer that serves a request can technically read it. DiCompute's [privacy expectations](/docs/privacy-expectations) page also says not to send regulated data, such as health data, today. Read that page before you decide what your app sends. Removing obvious identifiers lowers risk. It does not make data anonymous, and rare conditions or unusual combinations of facts can still point to one person.
+MedGemma on DiCompute runs on computers shared by DiCompute members. Whoever runs the computer that serves a request can technically read it. DiCompute's current [privacy policy](/privacy) says: "You may send de-identified health data to health models such as MedGemma. Do not send identifiable health data: names, dates of birth, record numbers, faces, addresses or other direct identifiers." Read that page before you decide what your app sends. Removing obvious identifiers lowers risk. It does not make data anonymous, and rare conditions or unusual combinations of facts can still point to one person.
 
 ## Send less, not just cleaner
 

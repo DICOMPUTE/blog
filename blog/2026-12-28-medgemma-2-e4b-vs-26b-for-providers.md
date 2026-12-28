@@ -49,7 +49,7 @@ These are fit rules, not speed promises. The app marks each model "Fits", "Fits,
 
 There is a catch to know about. The live [model list](/models) is what callers can request. While 26B has no provider, the desktop app may mark it as not offered by the network. If you want to try it, start sharing, then check the model page to see that your machine appears as capacity. If it does not get requests, go back to a model the network offers.
 
-Being first is no guarantee of traffic. Requests from other accounts reach your machine only if those accounts turned on community computers. Payouts are not available yet, as [Operate](/operate) shows.
+Being first is no guarantee of traffic. Requests from other accounts can reach your machine unless those accounts turned Community computers off. Payouts are not available yet, as [Operate](/operate) shows.
 
 ## Speed, as a caller sees it
 

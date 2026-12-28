@@ -13,7 +13,7 @@ Health questions are personal. Before you ask one, you should know who can read 
 
 ## The rule to know first
 
-DiCompute's [privacy policy](/privacy) says: "Do not send us regulated data (health, financial, biometric), other people's personal data, or anything you could not tolerate an operator seeing." The [terms](/terms) say the same.
+DiCompute's [privacy policy](/privacy) says: "You may send de-identified health data to health models such as MedGemma. Do not send identifiable health data: names, dates of birth, record numbers, faces, addresses or other direct identifiers." The [terms](/terms) say the same.
 
 So do not treat the chat as a private consulting room. General health questions, with nothing that points to a real person, are a very different thing from your medical file.
 
@@ -45,7 +45,7 @@ Remember what hides in pictures. X-rays and scans often have a name and date pri
 
 ## Turning community computers on and off
 
-Community computers are off until you turn them on. When you pick a model that only community computers are serving, the chat asks first. Choosing **Continue** turns them on for your whole account, so they may also run your other requests. **Not now** leaves them off.
+Community computers are on unless you turn them off. If you have turned them off and you pick a model that only community computers are serving, the chat asks first. Choosing **Continue** turns them on for your whole account, so they may also run your other requests. **Not now** leaves them off.
 
 To change your choice:
 
@@ -53,7 +53,7 @@ To change your choice:
 2. Find the card called **Community computers**.
 3. Switch **Allow community computers** on or off.
 
-When it is off, the card reads: "Off: every request from this account runs on DiCompute's own computers." Models that only community computers serve, including MedGemma 2 today, will ask you again before they answer.
+When it is off, the card reads: "Off: chats from this account run on DiCompute's own computers." Models that only community computers serve, including MedGemma 2 today, will ask you again before they answer.
 
 Turning it off affects what you send from then on. It cannot take back something already sent.
 

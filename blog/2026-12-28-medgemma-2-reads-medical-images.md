@@ -28,7 +28,7 @@ Prices, context length and live availability are on each [model page](/models/me
 1. Sign in or create an account at [dicompute.ai](/).
 2. Add credit in Settings, Billing.
 3. For the API, create a key as described in [API keys](/docs/api-keys). It is shown once, so store it in a secret store.
-4. MedGemma runs on computers shared by DiCompute members. If the chat asks you to allow community computers, allow it in Settings, Privacy. [Privacy expectations](/docs/privacy-expectations) explains what that means.
+4. MedGemma runs on computers shared by DiCompute members. Community computers is on by default. If you turned it off, switch on **Allow community computers** in Settings, Privacy. [Privacy expectations](/docs/privacy-expectations) explains what that means.
 
 ## Try it in the web chat
 

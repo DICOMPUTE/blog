@@ -29,7 +29,7 @@ If the connection drops, the next check picks the answer up. The question is not
 
 ## The backend
 
-Install `express` and `openai`, set `DICOMPUTE_API_KEY` from an [API key](/docs/api-keys), and turn on Community computers in Settings, Privacy. To try it, also set `DEMO_SESSION_TOKEN` to any test string and run the file with `tsx`.
+Install `express` and `openai`, set `DICOMPUTE_API_KEY` from an [API key](/docs/api-keys). Community computers is on by default; if you turned it off, switch on **Allow community computers** in Settings, Privacy. To try it, also set `DEMO_SESSION_TOKEN` to any test string and run the file with `tsx`.
 
 ```ts
 import { randomUUID } from "node:crypto";
@@ -150,7 +150,7 @@ The request also sends an opaque user ID in `user`. DiCompute can cap spend and 
 
 **No double charges.** The job ID doubles as the `Idempotency-Key`. A retry with the same key does not run the question again. See [idempotency](/docs/idempotency).
 
-**Errors.** The app sees only `done` or `failed`. Your log keeps the status and code. Watch for `402`, which means credit or a spend cap, and `403` `community_consent_required`, which means the setting above is off.
+**Errors.** The app sees only `done` or `failed`. Your log keeps the status and code. Watch for `402`, which means credit or a spend cap, and `403` `community_consent_required`, which means the account turned Community computers off.
 
 ## Before production
 

@@ -19,7 +19,7 @@ A key in browser code is a key anyone can copy and spend. DiCompute's chat route
 
 ## The server
 
-Install the packages with `npm install express openai` and `npm install -D tsx`. Set `DICOMPUTE_API_KEY` from an [API key](/docs/api-keys). MedGemma runs on members' computers, so also turn on Community computers in Settings, Privacy. Save this as `server.ts` and run `npx tsx server.ts`.
+Install the packages with `npm install express openai` and `npm install -D tsx`. Set `DICOMPUTE_API_KEY` from an [API key](/docs/api-keys). MedGemma runs on members' computers. Community computers is on by default; if you turned it off, switch on **Allow community computers** in Settings, Privacy. Save this as `server.ts` and run `npx tsx server.ts`.
 
 ```ts
 import express from "express";

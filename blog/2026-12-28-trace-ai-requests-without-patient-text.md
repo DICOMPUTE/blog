@@ -113,7 +113,7 @@ Two things can change that, so check them:
 - Request trace capture is opt-in. Leave it off for patient-facing traffic.
 - A deterministic request (`temperature: 0` or a `seed`, not streamed, no tools) can have its answer cached for a short time. Send the header `X-DiCo-Cache: no-store` to skip the cache.
 
-None of this changes who processes the request. MedGemma runs on computers shared by DiCompute members, and whoever runs one can technically read what it serves. Send de-identified data only. The same privacy page says not to send regulated data such as health data today, so read it before you go live.
+None of this changes who processes the request. MedGemma runs on computers shared by DiCompute members, and whoever runs one can technically read what it serves. Send de-identified data only. The current [privacy policy](/privacy) says: "You may send de-identified health data to health models such as MedGemma. Do not send identifiable health data: names, dates of birth, record numbers, faces, addresses or other direct identifiers." Read it before you go live.
 
 ## Keep a review trail, separately
 
