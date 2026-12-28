@@ -5,7 +5,8 @@ date: 2026-12-28
 authors: [DiCompute team]
 tags: [errors, reliability, health, api]
 categories: [engineering]
-cover: /blog/health-ai-errors-retries-fallback-checklist/opengraph-image
+cover: /blog-assets/blog/health-ai-errors-retries-fallback-checklist/banner.webp
+coverAlt: "Duotone editorial illustration: a tilted orbit ring around a solid point, with a second point travelling the ring, picked out in accent; a cyan accent on a deep ink field."
 ---
 
 A health app should never show a blank screen or a raw error to someone asking about a symptom. This checklist covers what your server should do when a model call goes wrong. It uses MedGemma 2 E4B (`medgemma-2-e4b-it`) as the example. The same rules apply to other models on DiCompute.

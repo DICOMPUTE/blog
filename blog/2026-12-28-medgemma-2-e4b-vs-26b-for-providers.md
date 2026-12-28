@@ -5,7 +5,8 @@ date: 2026-12-28
 authors: [DiCompute team]
 tags: [providers, models, health, hardware]
 categories: [providers]
-cover: /blog/medgemma-2-e4b-vs-26b-for-providers/opengraph-image
+cover: /blog-assets/blog/medgemma-2-e4b-vs-26b-for-providers/banner.webp
+coverAlt: "Duotone editorial illustration: a tilted orbit ring around a solid point, with a second point travelling the ring, picked out in accent; a blue accent on a deep ink field."
 ---
 
 DiCompute has two MedGemma 2 models in its catalog. Both are from Google and both take images. One is small and serving today. The other is larger and is waiting for its first provider.

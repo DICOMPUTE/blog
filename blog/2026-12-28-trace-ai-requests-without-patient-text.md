@@ -5,7 +5,8 @@ date: 2026-12-28
 authors: [DiCompute team]
 tags: [logging, observability, health, privacy]
 categories: [engineering]
-cover: /blog/trace-ai-requests-without-patient-text/opengraph-image
+cover: /blog-assets/blog/trace-ai-requests-without-patient-text/banner.webp
+coverAlt: "Duotone editorial illustration: a tilted orbit ring around a solid point, with a second point travelling the ring, picked out in accent; a cyan accent on a deep ink field."
 ---
 
 When a health feature misbehaves, you need to know which request failed, when, with what status and at what cost. You do not need the patient's words to answer that. Log identifiers and numbers, and leave the text out.

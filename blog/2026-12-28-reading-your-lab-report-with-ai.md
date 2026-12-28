@@ -5,7 +5,8 @@ date: 2026-12-28
 authors: [DiCompute team]
 tags: [health, chat, privacy]
 categories: [product]
-cover: /blog/reading-your-lab-report-with-ai/opengraph-image
+cover: /blog-assets/blog/reading-your-lab-report-with-ai/banner.webp
+coverAlt: "Duotone editorial illustration: three flowing bands crossing the upper frame, the middle one picked out in accent; an amber accent on a deep ink field."
 ---
 
 A lab report is a page of abbreviations, numbers and arrows. An AI model can help you understand the words. It should not be the one that tells you what they mean for you.

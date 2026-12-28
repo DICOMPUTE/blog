@@ -5,7 +5,8 @@ date: 2026-12-28
 authors: [DiCompute team]
 tags: [health, privacy, chat]
 categories: [product]
-cover: /blog/health-ai-privacy-on-dicompute/opengraph-image
+cover: /blog-assets/blog/health-ai-privacy-on-dicompute/banner.webp
+coverAlt: "Duotone editorial illustration: a tilted orbit ring around a solid point, with a second point travelling the ring, picked out in accent; an amber accent on a deep ink field."
 ---
 
 Health questions are personal. Before you ask one, you should know who can read it. Here is the plain version, and the settings that change it.

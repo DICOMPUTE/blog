@@ -5,7 +5,8 @@ date: 2026-12-28
 authors: [DiCompute team]
 tags: [billing, costs, health, api]
 categories: [engineering]
-cover: /blog/control-health-ai-costs/opengraph-image
+cover: /blog-assets/blog/control-health-ai-costs/banner.webp
+coverAlt: "Duotone editorial illustration: ruled ledger lines crossed by small tally groups, one group picked out in accent; a cyan accent on a deep ink field."
 ---
 
 You can control the cost of a model feature with four things: what you send, how long the reply may be, how often it is called, and a hard stop when something goes wrong. Here is each one for MedGemma on DiCompute.

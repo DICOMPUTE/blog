@@ -5,7 +5,8 @@ date: 2026-12-28
 authors: [DiCompute team]
 tags: [health, api, python, fastapi, tutorial]
 categories: [engineering]
-cover: /blog/fastapi-health-chatbot-backend/opengraph-image
+cover: /blog-assets/blog/fastapi-health-chatbot-backend/banner.webp
+coverAlt: "Duotone editorial illustration: a tilted orbit ring around a solid point, with a second point travelling the ring, picked out in accent; a cyan accent on a deep ink field."
 ---
 
 This post builds a chatbot backend in Python. It accepts a conversation, adds your safety instructions, calls MedGemma 2 on DiCompute and returns one answer. An app like Shealth AI could put a health companion in front of it.

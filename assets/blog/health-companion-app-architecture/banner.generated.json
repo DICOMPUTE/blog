@@ -1,0 +1,26 @@
+{
+  "engine": "article-banner/1",
+  "generator": "scripts/banner/generate.ts",
+  "seed": 3637004181,
+  "seedSuffix": "",
+  "generatedAt": "2026-12-28T12:35:09.379Z",
+  "brief": {
+    "title": "How to build a health companion app on DiCompute",
+    "motif": "orbit",
+    "motifMatched": [
+      "model",
+      "compute"
+    ],
+    "accentCategory": "product",
+    "accent": "#f09249",
+    "composition": "one focal motif right of centre in the upper 60%, calm lower 40%, flat duotone with uniform film grain"
+  },
+  "checks": {
+    "width": 1600,
+    "height": 900,
+    "bytes": 9292,
+    "maxBytes": 307200,
+    "lower40ContrastVsWhite": "19.62:1",
+    "ocr": "not applicable -- engine A renders no text layers"
+  }
+}

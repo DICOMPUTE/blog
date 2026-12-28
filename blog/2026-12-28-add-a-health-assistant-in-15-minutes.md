@@ -5,7 +5,8 @@ date: 2026-12-28
 authors: [DiCompute team]
 tags: [health, api, node, typescript, tutorial]
 categories: [engineering]
-cover: /blog/add-a-health-assistant-in-15-minutes/opengraph-image
+cover: /blog-assets/blog/add-a-health-assistant-in-15-minutes/banner.webp
+coverAlt: "Duotone editorial illustration: a tilted orbit ring around a solid point, with a second point travelling the ring, picked out in accent; a cyan accent on a deep ink field."
 ---
 
 An app like [Shealth AI](https://shealth.ai) needs a model that can explain health questions in plain language. You do not have to host one. This guide adds a single server route that calls MedGemma 2 on DiCompute. Your web or mobile app then calls your route.

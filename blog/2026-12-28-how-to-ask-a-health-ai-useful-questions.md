@@ -5,7 +5,8 @@ date: 2026-12-28
 authors: [DiCompute team]
 tags: [health, prompting, chat]
 categories: [product]
-cover: /blog/how-to-ask-a-health-ai-useful-questions/opengraph-image
+cover: /blog-assets/blog/how-to-ask-a-health-ai-useful-questions/banner.webp
+coverAlt: "Duotone editorial illustration: a tilted orbit ring around a solid point, with a second point travelling the ring, picked out in accent; an amber accent on a deep ink field."
 ---
 
 A health AI answers the question you typed, not the one in your head. A few habits make its answers clearer and easier to check. They work with MedGemma 2 in the DiCompute [web chat](/console), and most work anywhere.

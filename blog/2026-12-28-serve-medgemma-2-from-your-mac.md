@@ -5,7 +5,8 @@ date: 2026-12-28
 authors: [DiCompute team]
 tags: [providers, models, health, mac, desktop]
 categories: [providers]
-cover: /blog/serve-medgemma-2-from-your-mac/opengraph-image
+cover: /blog-assets/blog/serve-medgemma-2-from-your-mac/banner.webp
+coverAlt: "Duotone editorial illustration: a tilted orbit ring around a solid point, with a second point travelling the ring, picked out in accent; a blue accent on a deep ink field."
 ---
 
 DiCompute Desktop has a Share compute screen. It runs a model on your computer and serves requests from the network, with no terminal needed. This guide covers MedGemma 2 E4B (`medgemma-2-e4b-it`), Google's open medical model, on a Mac.

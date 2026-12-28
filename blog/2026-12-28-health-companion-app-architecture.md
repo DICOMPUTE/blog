@@ -5,7 +5,8 @@ date: 2026-12-28
 authors: [DiCompute team]
 tags: [health, api, models, streaming, tutorial]
 categories: [product]
-cover: /blog/health-companion-app-architecture/opengraph-image
+cover: /blog-assets/blog/health-companion-app-architecture/banner.webp
+coverAlt: "Duotone editorial illustration: a tilted orbit ring around a solid point, with a second point travelling the ring, picked out in accent; an amber accent on a deep ink field."
 ---
 
 A health companion answers everyday questions: what a lab value means, what to ask a doctor, how a medicine is usually taken. [Shealth AI](https://shealth.ai) lists a health companion among its products. Here is how an app like that could be built on DiCompute. It is a pattern, not a description of Shealth's own system.

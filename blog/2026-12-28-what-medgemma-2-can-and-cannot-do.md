@@ -5,7 +5,8 @@ date: 2026-12-28
 authors: [DiCompute team]
 tags: [health, models, vision, chat]
 categories: [product]
-cover: /blog/what-medgemma-2-can-and-cannot-do/opengraph-image
+cover: /blog-assets/blog/what-medgemma-2-can-and-cannot-do/banner.webp
+coverAlt: "Duotone editorial illustration: a tilted orbit ring around a solid point, with a second point travelling the ring, picked out in accent; an amber accent on a deep ink field."
 ---
 
 MedGemma 2 is a medical AI model made by Google. On DiCompute you can use the E4B version in the [web chat](/console), where you can type a question or attach a picture. This guide is for anyone who wants to know how far to trust it.

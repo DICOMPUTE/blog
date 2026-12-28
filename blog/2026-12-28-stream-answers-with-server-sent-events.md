@@ -5,7 +5,8 @@ date: 2026-12-28
 authors: [DiCompute team]
 tags: [streaming, frontend, node, health, tutorial]
 categories: [engineering]
-cover: /blog/stream-answers-with-server-sent-events/opengraph-image
+cover: /blog-assets/blog/stream-answers-with-server-sent-events/banner.webp
+coverAlt: "Duotone editorial illustration: four ascending steps, the highest picked out in accent; a cyan accent on a deep ink field."
 ---
 
 MedGemma 2 thinks before it answers, so a full reply takes a while. In DiCompute's tests on 28 December it took 20 to 50 seconds, with the first streamed byte after about 0.6 seconds. Streaming lets your page show that work has started.

@@ -5,7 +5,8 @@ date: 2026-12-28
 authors: [DiCompute team]
 tags: [health, evaluation, vision, models]
 categories: [engineering]
-cover: /blog/testing-a-health-ai-feature-before-launch/opengraph-image
+cover: /blog-assets/blog/testing-a-health-ai-feature-before-launch/banner.webp
+coverAlt: "Duotone editorial illustration: four ascending steps, the highest picked out in accent; a cyan accent on a deep ink field."
 ---
 
 A health feature can look excellent in a demo and still miss a fracture. Test it on cases where you already know the answer, before any user sees it.

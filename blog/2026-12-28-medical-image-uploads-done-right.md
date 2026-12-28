@@ -5,7 +5,8 @@ date: 2026-12-28
 authors: [DiCompute team]
 tags: [vision, api, health, images]
 categories: [engineering]
-cover: /blog/medical-image-uploads-done-right/opengraph-image
+cover: /blog-assets/blog/medical-image-uploads-done-right/banner.webp
+coverAlt: "Duotone editorial illustration: a tilted orbit ring around a solid point, with a second point travelling the ring, picked out in accent; a cyan accent on a deep ink field."
 ---
 
 Most image errors happen before the model sees anything. A phone photo is too big, a file is in the wrong format, or the image goes to a model that cannot read it. A small preparation step on your server fixes all three.

@@ -5,7 +5,8 @@ date: 2026-12-28
 authors: [DiCompute team]
 tags: [health, vision, api, models, tutorial]
 categories: [product]
-cover: /blog/build-a-medical-imaging-sandbox/opengraph-image
+cover: /blog-assets/blog/build-a-medical-imaging-sandbox/banner.webp
+coverAlt: "Duotone editorial illustration: a tilted orbit ring around a solid point, with a second point travelling the ring, picked out in accent; an amber accent on a deep ink field."
 ---
 
 [Shealth AI](https://shealth.ai) lists an imaging sandbox among its products. This post shows one way an app like that could be built on DiCompute. It is a general pattern, not a description of Shealth's own code.

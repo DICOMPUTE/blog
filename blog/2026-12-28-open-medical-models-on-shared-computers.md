@@ -5,7 +5,8 @@ date: 2026-12-28
 authors: [DiCompute team]
 tags: [health, models, privacy, pricing]
 categories: [product]
-cover: /blog/open-medical-models-on-shared-computers/opengraph-image
+cover: /blog-assets/blog/open-medical-models-on-shared-computers/banner.webp
+coverAlt: "Duotone editorial illustration: a single path splitting in two at a small accent node; an amber accent on a deep ink field."
 ---
 
 [Shealth AI](https://shealth.ai), a health AI company, uses DiCompute's API to run MedGemma 2. Why might a company like that choose this route, and what should it weigh first?

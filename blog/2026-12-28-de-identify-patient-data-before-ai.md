@@ -5,7 +5,8 @@ date: 2026-12-28
 authors: [DiCompute team]
 tags: [health, privacy, engineering, vision]
 categories: [engineering]
-cover: /blog/de-identify-patient-data-before-ai/opengraph-image
+cover: /blog-assets/blog/de-identify-patient-data-before-ai/banner.webp
+coverAlt: "Duotone editorial illustration: three stacked offset layers seen at an angle, the top face picked out in accent; a cyan accent on a deep ink field."
 ---
 
 A model rarely needs to know who the patient is. It needs the finding, the value, the age band and the question. Everything else is risk with no benefit. This post shows patterns for stripping identity on your own server, before the request leaves it.

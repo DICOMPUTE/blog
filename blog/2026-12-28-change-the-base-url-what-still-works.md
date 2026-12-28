@@ -5,7 +5,8 @@ date: 2026-12-28
 authors: [DiCompute team]
 tags: [openai-compatible, migration, sdk, python]
 categories: [engineering]
-cover: /blog/change-the-base-url-what-still-works/opengraph-image
+cover: /blog-assets/blog/change-the-base-url-what-still-works/banner.webp
+coverAlt: "Duotone editorial illustration: a tilted orbit ring around a solid point, with a second point travelling the ring, picked out in accent; a cyan accent on a deep ink field."
 ---
 
 If your app already uses an OpenAI SDK, the first step to DiCompute is a configuration change. The second step is checking what your app relies on. This post covers both, with results checked against the live API on 28 December.

@@ -5,7 +5,8 @@ date: 2026-12-28
 authors: [DiCompute team]
 tags: [mobile, api, security, health, typescript]
 categories: [engineering]
-cover: /blog/ai-answers-in-mobile-apps/opengraph-image
+cover: /blog-assets/blog/ai-answers-in-mobile-apps/banner.webp
+coverAlt: "Duotone editorial illustration: a rounded gateway arch drawn in outline, a single accent block resting on its crown; a cyan accent on a deep ink field."
 ---
 
 A phone is a hard place to wait for an AI answer. The user locks the screen, switches apps or walks into a lift. MedGemma 2 took 20 to 50 seconds for a full answer in DiCompute's tests on 28 December. This post shows a pattern that survives that.
