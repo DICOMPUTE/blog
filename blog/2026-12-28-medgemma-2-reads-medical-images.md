@@ -18,7 +18,7 @@ This post is for health teams who want to try it end to end: what it does, how t
 | Model | Model ID | Reads images | Status on 28 December |
 | --- | --- | --- | --- |
 | MedGemma 2 E4B | `medgemma-2-e4b-it` | Yes | Live, the recommended health model |
-| MedGemma 2 26B | `medgemma-2-26b-a4b-it` | Yes | Listed, waiting for providers to serve it |
+| MedGemma 2 26B | `medgemma-2-26b-a4b-it` | Yes | Coming: not offered until a provider serves it |
 | MedGemma 4B | `medgemma-4b-it` | No | Live, for text questions |
 
 Prices, context length and live availability are on each [model page](/models/medgemma-2-e4b-it) and in the [model list](/models). Typical uses: describing a chest X-ray, a skin or retina photo, or a scan; reading a photographed lab report; and explaining symptoms, medicines and lab values.

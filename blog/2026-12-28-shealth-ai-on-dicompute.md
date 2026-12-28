@@ -48,7 +48,7 @@ export async function* askHealthQuestion(question: string) {
     messages: [{ role: "user", content: question }],
   });
   for await (const chunk of stream) {
-    const text = chunk.choices[0]?.delta?.content;
+    const text = chunk.choices?.[0]?.delta?.content;
     if (text) yield text;
   }
 }
